@@ -1,0 +1,35 @@
+{
+  "kind": "collectionType",
+  "collectionName": "resource_hubs",
+  "info": {
+    "singularName": "resource-hub",
+    "pluralName": "resource-hubs",
+    "displayName": "Resource Hub"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "i18n": {
+      "localized": true
+    }
+  },
+  "attributes": {
+    "Title": {
+      "type": "string",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    },
+    "Description": {
+      "type": "string",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    }
+  }
+}
